@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-azure-datalake-store-filesystem",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Creates Azure Data Lake Store filesystem client.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-azure-datalake-store-filesystem",
